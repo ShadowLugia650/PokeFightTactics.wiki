@@ -1,0 +1,2 @@
+### Why does the game crash when I exit options?
+ Your antivirus probably prevents the game from modifying config/options.txt. You can allow the app to edit that file through your antivirus or you can edit the file manually.
