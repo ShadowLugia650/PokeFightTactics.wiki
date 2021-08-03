@@ -1,7 +1,7 @@
 # Teambuilding Page
 * Click and drag a Pokemon to move it to or from your team. You can drag items onto Pokemon to give it to them or drag a Pokemon with an item to the item bag to take the item away. 
 * When you click on a Pokemon, you can see its moves, ability, and role. Hovering over their moves, ability, or role will display some information about them. 
-* You may have up to 6 or 8 Pokemon on your team (Depending on your options), and they will be placed onto the battlefield in a horizontal line, with the top line of Pokemon on the left and the bottom line of on the right. 
+* You may have up to 6 or 8 Pokemon on your team (depending on your options), and they will be placed onto the battlefield in a horizontal line, with the top line of Pokemon on the left and the bottom line of on the right. 
 * When you're done setting up your team, you can click the 'Battle' button or press the spacebar to begin the fight!
 
 # Battle Screen
