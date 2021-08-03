@@ -1,0 +1,10 @@
+# Teambuilding Page
+* Click and drag a Pokemon to move it to or from your team. You can drag items onto Pokemon to give it to them or drag a Pokemon with an item to the item bag to take the item away. 
+* When you click on a Pokemon, you can see its moves, ability, and role. Hovering over their moves, ability, or role will display some information about them. 
+* You may have up to 6 or 8 Pokemon on your team (Depending on your options), and they will be placed onto the battlefield in a horizontal line, with the top line of Pokemon on the left and the bottom line of on the right. 
+* When you're done setting up your team, you can click the 'Battle' button or press the spacebar to begin the fight!
+
+# Battle Screen
+* Clicking on a Pokemon will display its stat boosts, ability, and health. You can still hover over their moves, ability, and role on this screen. If they are able to mega evolve, there will be a Mega Stone in the bottom right (bottom left if you have mirrored layout). Clicking this will instantly mega evolve your Pokemon. Currently, you may mega evolve as many Pokemon as you want, though this may change in the future. You can also see the distance your Pokemon can move in dark green squares around them. You can right click on one of those squares to move them there.
+* At the bottom, you can click on one of your Pokemon's moves to show its range and available targets. The range is displayed in dark blue, and the targets in dark green. Clicking on one of the targets will set the selected move to be used on that target. You may change your currently selected move at any time before you end your turn. Each Pokemon's currently selected move is outlined in white, and the target they have selected will have a target symbol on them. All of your Pokemon can have a selected move every turn. Pressing spacebar or clicking the (to be added) 'End Turn' button will end your turn.
+* If you have a Pokemon on your team with the Premonition ability, or you have activated "Enemy Intents" in the options menu, you can click on an enemy Pokemon to view their currently selected move at the bottom.
